@@ -17,9 +17,12 @@ of you.
 Check these files in the target repository, in this order. Quote the relevant
 rule back to the author instead of paraphrasing it:
 
-1. `AGENTS.md` or `CLAUDE.md`: rules for coding agents. They win over anything
+1. `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md` or an AI policy
+   file such as `AI_POLICY.md`: rules for coding agents. They win over anything
    in this skill.
-2. `CONTRIBUTING.md` and the contributing pages on the project website.
+2. `CONTRIBUTING.md` and the contributing pages on the project website. A short
+   `CONTRIBUTING.md` often only points to `docs/`, and some projects keep the
+   guide in `docs/development/` under another name.
 3. `.github/pull_request_template.md`: the checklist reviewers expect to see
    completed. Do not delete or edit the checklist (KEDA's `AGENTS.md` says so).
 4. `GOVERNANCE.md`, `MAINTAINERS.md`, `OWNERS`, `.github/CODEOWNERS`: who
@@ -39,8 +42,18 @@ from a maintainer, and that agents must not post comments asking for an
 assignment or assign issues themselves. Check for a rule like this before
 writing any code.
 
-If the project states no policy on coding agents, ask the author before
-posting any comment or review reply on their behalf.
+Some projects ask that the contributor writes all discussion and review replies
+personally. Crossplane's
+[AI policy](https://github.com/crossplane/crossplane/blob/main/AI_POLICY.md)
+and the OPA
+[contributing guide](https://github.com/open-policy-agent/opa/blob/a31eb820e4500721c68a730e1feb1f76faefcf07/docs/docs/contrib-code.md)
+say so, and the OpenTelemetry Collector's
+[`AGENTS.md`](https://github.com/open-telemetry/opentelemetry-collector/blob/78b98e74fdfd6cf55ee7ce7e1ebd842e8389bb51/AGENTS.md)
+tells agents not to post AI-generated comments. In those projects, explain what
+a reviewer asked and list the points to answer, but let the author write and
+post the reply. If the project states no policy on coding agents, ask the author
+before posting any comment or review reply on their behalf. The skill
+`cncf-contributing` covers AI policies, sign-off and fork setup in more detail.
 
 ### When the project documents little or nothing
 
