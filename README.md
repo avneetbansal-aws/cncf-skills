@@ -12,15 +12,14 @@ extend or override them with their own skills, such as
 [kubernetes-skills](https://github.com/stmcginnis/kubernetes-skills). When a
 project's rules differ from these skills, the project's rules win.
 
-The skills are placeholders for now. Each `SKILL.md` lists the pages it will
-be written from.
+Some skills are still placeholders. Each placeholder `SKILL.md` lists the
+pages it will be written from.
 
 | Skill | Use it for |
 |---|---|
 | [`cncf-contributing`](skills/cncf-contributing/SKILL.md) | Community channels, choosing a project, finding and claiming issues, dev setup |
-| [`cncf-pull-request`](skills/cncf-pull-request/SKILL.md) | Git, commit messages, pull requests, review, SSH keys and 2FA |
 | [`cncf-mentorship`](skills/cncf-mentorship/SKILL.md) | LFX Mentorship, Google Summer of Code, Outreachy |
-| [`cncf-review-loop`](skills/cncf-review-loop/SKILL.md) | Moving an open pull request through review and merge, failing checks, what an agent may do for the author |
+| [`cncf-review-loop`](skills/cncf-review-loop/SKILL.md) | Opening a pull request and moving it through review and merge, failing checks, what an agent may do for the author |
 
 ## Install
 
@@ -78,7 +77,7 @@ Repeat for each skill.
 
 ### Claude.ai, ChatGPT, and other upload-based tools
 
-Zip a single skill directory (for example `skills/cncf-pull-request/`) and
+Zip a single skill directory (for example `skills/cncf-review-loop/`) and
 upload it as a custom skill.
 
 ## Contributing

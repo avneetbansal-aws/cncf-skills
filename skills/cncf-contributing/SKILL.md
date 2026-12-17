@@ -14,4 +14,4 @@ TODO: write this skill from these sources:
 - [New Contributors](https://contribute.cncf.io/contributors/): project
   opportunities, TAGs, community groups, ambassadors
 
-Related skills: `cncf-pull-request`, `cncf-mentorship`.
+Related skills: `cncf-review-loop`, `cncf-mentorship`.
