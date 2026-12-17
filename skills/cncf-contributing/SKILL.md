@@ -40,7 +40,7 @@ The most specific policy wins: the project's, then the Linux Foundation's.
   not conflict with the project's license, and that any third-party material
   has permission and attribution. An employer may have stricter rules.
 - Read the project's own policy before writing a commit message or PR
-  description. Projects differ on disclosure, trailers and who writes replies.
+  description.
 - If the project says nothing: the human author reads the full diff, runs the
   checks and can explain every change. Disclose AI use in one plain sentence in
   the PR description. Do not name an AI tool as author, co-author or signer.
@@ -48,16 +48,8 @@ The most specific policy wins: the project's, then the Linux Foundation's.
 
 ## 3. Sign-off
 
-Check the guide for which one applies.
-
-- **DCO:** a `Signed-off-by:` line on every commit (`git commit -s`), with
-  name and email matching the commit author
-  ([DCO](https://developercertificate.org/)).
-- **CLA:** a bot comments on the first PR with a signing link. For Kubernetes
-  conventions see the [CLA guide](https://github.com/kubernetes/community/blob/main/CLA.md).
-
-Signing is the author's own act. Do not sign for them. Tell them what is
-missing and where to do it.
+If the project requires a DCO sign-off or a CLA, the author signs, not you.
+Tell them what is missing and where to do it.
 
 ## 4. Fork and branch
 
@@ -79,10 +71,6 @@ Enable 2FA on the GitHub account
 3. Comment that you would like to work on it and wait for a maintainer.
 4. Do not open a PR without commenting first, and do not hold several issues at
    once ([FAQ](https://contribute.cncf.io/contributors/faq/)).
-
-Some projects require an approved, assigned issue before any PR. If the guide
-says the author must request assignment, tell the author. Do not post the
-request.
 
 ## 6. Proposals and scope
 
