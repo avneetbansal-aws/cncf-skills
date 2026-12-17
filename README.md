@@ -20,6 +20,7 @@ be written from.
 | [`cncf-contributing`](skills/cncf-contributing/SKILL.md) | Community channels, choosing a project, finding and claiming issues, dev setup |
 | [`cncf-pull-request`](skills/cncf-pull-request/SKILL.md) | Git, commit messages, pull requests, review, SSH keys and 2FA |
 | [`cncf-mentorship`](skills/cncf-mentorship/SKILL.md) | LFX Mentorship, Google Summer of Code, Outreachy |
+| [`cncf-review-loop`](skills/cncf-review-loop/SKILL.md) | Moving an open pull request through review and merge, failing checks, what an agent may do for the author |
 
 ## Install
 
