@@ -1,0 +1,12 @@
+{
+  "name": "cncf-skills",
+  "description": "Agent skills for contributing to CNCF projects",
+  "owner": { "name": "Sean McGinnis" },
+  "plugins": [
+    {
+      "name": "cncf-contributor",
+      "source": "./",
+      "description": "CNCF-wide contributor workflow: getting started, finding issues, commits and pull requests, and mentorship programs"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "cncf-contributor",
+  "description": "CNCF-wide contributor workflow: getting started, finding issues, commits and pull requests, and mentorship programs",
+  "author": { "name": "Sean McGinnis" },
+  "homepage": "https://github.com/stmcginnis/cncf-skills",
+  "repository": "https://github.com/stmcginnis/cncf-skills",
+  "license": "Apache-2.0"
+}
