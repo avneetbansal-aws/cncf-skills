@@ -7,11 +7,10 @@ license: Apache-2.0
 
 Every project is slightly different
 ([FAQ](https://contribute.cncf.io/contributors/faq/)). Read the target
-repository's rules first. They win over this skill. Related skills:
-`cncf-pull-request` (commits and PR text) and `cncf-review-loop` (review and
-merge).
+repository's rules first. They win over this skill. For commits, opening a
+PR and review, use `cncf-review-loop`.
 
-## 1. Find the rules
+## Find the rules
 
 Read these on the default branch, not a PR branch or fork:
 
@@ -31,7 +30,7 @@ instead of assuming `main`:
 If the project documents little, infer its norms from recent merged PRs and tell
 the author which points are inferred.
 
-## 2. AI use
+## AI use
 
 The most specific policy wins: the project's, then the Linux Foundation's.
 
@@ -46,12 +45,12 @@ The most specific policy wins: the project's, then the Linux Foundation's.
   the PR description. Do not name an AI tool as author, co-author or signer.
   Show the author any comment before it is posted.
 
-## 3. Sign-off
+## Sign-off
 
 If the project requires a DCO sign-off or a CLA, the author signs, not you.
 Tell them what is missing and where to do it.
 
-## 4. Fork and branch
+## Fork and branch
 
 1. Fork the repository and clone the fork.
 2. Add the original repository as the `upstream` remote.
@@ -62,7 +61,7 @@ Tell them what is missing and where to do it.
 Enable 2FA on the GitHub account
 ([FAQ](https://contribute.cncf.io/contributors/faq/)).
 
-## 5. Find and claim an issue
+## Find and claim an issue
 
 1. Look for `good first issue` and `help wanted` labels, or use
    [CLOTributor](https://clotributor.dev/).
@@ -72,18 +71,18 @@ Enable 2FA on the GitHub account
 4. Do not open a PR without commenting first, and do not hold several issues at
    once ([FAQ](https://contribute.cncf.io/contributors/faq/)).
 
-## 6. Proposals and scope
+## Proposals and scope
 
 Look for `designs/`, `proposals/`, `rfcs/` or a section in `CONTRIBUTING.md`.
 If the project has none and the change is large, ask in the issue first. Keep
 the change inside the issue. Start small, with one PR at a time.
 
-## 7. Where to ask
+## Where to ask
 
 Use the channels the guide or README lists: Slack, a mailing list or community
 meetings. If none are listed, ask in the issue.
 
-## 8. Tell the author
+## Tell the author
 
 Say which rules you found and where, which you inferred, and what the author
 must do personally: sign the CLA, request assignment, claim the issue, write
